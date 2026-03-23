@@ -13,7 +13,7 @@ def safe_code(code: list) -> bool:
             print('You succeeded!')
             return True
 
-print(safe_code([1, 2, 3, 10, 20, 30]))
+print(safe_code([77, 12, 43, 100, 51]))
 
 # another way :
 
@@ -27,11 +27,11 @@ def safe_code2(code: list) -> bool:
             print('Correct')
             i += 1
         else:
-            print('Wrong. try again from thr start')
+            print('Wrong. try again from the start')
             i = 0
             continue
         if i == len(code):
             print('You succeeded!')
             return True
 
-print(safe_code2([1, 2, 3, 10, 20, 30]))
+print(safe_code2([77, 12, 43, 100, 51]))

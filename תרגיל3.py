@@ -24,6 +24,9 @@ while True:
     if bet > money:
         print("Your bet is greater than the money you have. Try again.")
         continue
+    elif bet <= 0:
+        print("Your bet must be greater than 0. Try again.")
+        continue
     else:
         round = []
         for i in range(3):
@@ -50,7 +53,3 @@ while True:
         if not another_round():
             break
         continue
-
-
-
-
